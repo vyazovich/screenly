@@ -7,6 +7,7 @@ Instructions for coding agents working in this repo.
 Follow the repo's own docs for app-specific work:
 
 - [README.md](README.md) — project overview
+- Keep `graphify-out/graph.json` in git; ignore the rest of `graphify-out/`.
 
 This repo has no other agent instruction files.
 
